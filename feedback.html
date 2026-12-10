@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обратная связь</title>
+</head>
+<body>
+  <header>
+    <h1>Обратная связь</h1>
+    <nav>
+      <a href="index.html">Главная</a> |
+      <a href="feedback.html">Обратная связь</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Учебная форма</h2>
+      <p>Форма показывает разные поля ввода. Отправка сообщений не подключена.</p>
+      <form>
+        <fieldset>
+          <legend>О вас</legend>
+          <p><label for="name">Имя:</label><br>
+            <input id="name" name="name" type="text" autocomplete="given-name"></p>
+          <p><label for="course">Курс:</label><br>
+            <input id="course" name="course" type="number" min="1" max="6"></p>
+          <datalist id="interests">
+            <option value="Математика"></option>
+            <option value="Программирование"></option>
+          </datalist>
+        </fieldset>
+        <fieldset>
+          <legend>Сообщение</legend>
+          <p><label for="topic">Тема:</label><br>
+            <select id="topic" name="topic">
+              <optgroup label="Учёба">
+                <option value="question">Вопрос</option>
+                <option value="project">Предложение</option>
+              </optgroup>
+              <optgroup label="Сайт">
+                <option value="review">Отзыв</option>
+                <option value="error">Ошибка</option>
+              </optgroup>
+            </select></p>
+          <p>Предпочтительный формат:</p>
+          <p><label><input type="radio" name="format" value="text" checked> Переписка</label><br>
+            <label><input type="radio" name="format" value="meeting"> Встреча</label></p>
+          <p><label for="date">Удобная дата:</label><br>
+            <input id="date" name="date" type="date"></p>
+          <p><label for="message">Текст сообщения:</label><br>
+            <textarea id="message" name="message" rows="5" cols="30"></textarea></p>
+          <p><label for="rating">Оценка сайта от 1 до 10:</label><br>
+            <input id="rating" name="rating" type="range" min="1" max="10" value="5"></p>
+          <p><label><input type="checkbox" name="demo"> Я принимаю пользовательское соглашение.</label></p>
+        </fieldset>
+        <p>
+          <button type="submit" disabled>Отправить</button>
+          <button type="reset">Очистить</button>
+        </p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <hr>
+    <p>Иван. ВШЭ. Прикладная математика, 4 курс.<br>
+      <a href="index.html">Вернуться на главную</a></p>
+  </footer>
+</body>
+</html>

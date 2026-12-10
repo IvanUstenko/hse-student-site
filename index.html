@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="./">
+  <title>Я — студент ВШЭ</title>
+  <link rel="author" href="index.html">
+  <style></style>
+  <script></script>
+</head>
+<body>
+  <header>
+    <h1>Я — студент ВШЭ</h1>
+    <nav>
+      <a href="index.html">Главная</a> |
+      <a href="feedback.html">Обратная связь</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+      <h2>Обо мне</h2>
+      <p>Меня зовут <strong>Иван</strong>. <mark>Я студент ВШЭ</mark>, учусь на программе
+        <span>«Прикладная математика»</span>, <data value="4">4 курс</data>.</p>
+      <figure>
+        <picture>
+          <source srcset="https://upload.wikimedia.org/wikipedia/commons/0/01/Cat_%284849043080%29.jpg" type="image/jpeg">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Cat_%284849043080%29.jpg" width="300" height="199" alt="Чёрно-белый кот среди высокой травы" usemap="#navigation">
+        </picture>
+        <map name="navigation">
+          <area shape="rect" coords="0,0,150,199" href="#study" alt="Перейти к разделу об учёбе">
+          <area shape="rect" coords="151,0,300,199" href="feedback.html" alt="Открыть форму обратной связи">
+        </map>
+        <figcaption>Кот среди травы. Фото: Nicolas Vigier, <a href="https://commons.wikimedia.org/wiki/File:Cat_(4849043080).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+      </figure>
+      <section id="study">
+        <h2>Учёба</h2>
+        <p>Прикладная математика — это область математики, которая занимается применением <em>математических методов</em>.</p>
+        <h3>Основные направления</h3>
+        <ul>
+          <li>Математические модели</li>
+          <li>Алгоритмы и вычисления</li>
+        </ul>
+        <h3>Порядок решения задачи</h3>
+        <ol>
+          <li>Изучить условие</li>
+          <li>Выбрать метод решения</li>
+          <li>Выполнить вычисления</li>
+        </ol>
+        <h4>Пример функции</h4>
+        <p>y = x<sup>2</sup>.</p>
+        <h5>Вычисление</h5>
+        <p>При x = 2 получаем y = 4.</p>
+        <h6>Проверка</h6>
+        <p>При x = −2 также получаем y = 4.</p>
+        <dl>
+          <dt>Модель</dt><dd>Математическое описание задачи.</dd>
+          <dt>Алгоритм</dt><dd>Последовательность действий для её решения.</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Работа над сайтом</h2>
+        <table>
+          <caption>Пример учебного плана</caption>
+          <colgroup><col><col></colgroup>
+          <thead><tr><th scope="col">Этап</th><th scope="col">Часы</th></tr></thead>
+          <tbody>
+            <tr><td>Подготовить текст</td><td>1</td></tr>
+            <tr><td>Создать страницы</td><td>2</td></tr>
+            <tr><td>Проверить сайт</td><td>1</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Всего</th><td><output>4</output></td></tr></tfoot>
+        </table>
+      </section>
+    </article>
+    <hr>
+    <section>
+      <h2>Использование других</h2>
+      <details>
+        <summary>Изображения и графика</summary>
+        <object data="https://upload.wikimedia.org/wikipedia/commons/0/01/Cat_%284849043080%29.jpg" type="image/jpeg" width="300" height="199">
+          <param name="description" value="Кот">
+          <a href="https://upload.wikimedia.org/wikipedia/commons/0/01/Cat_%284849043080%29.jpg">Открыть картинку</a>
+        </object>
+        <br>
+        <embed src="https://upload.wikimedia.org/wikipedia/commons/0/01/Cat_%284849043080%29.jpg" type="image/jpeg" width="300" height="199" title="Кот среди травы">
+        <svg xmlns="http://www.w3.org/2000/svg" width="200" height="30" role="img" aria-label="Горизонтальная линия">
+          <line x1="0" y1="15" x2="200" y2="15" stroke="black"/>
+        </svg>
+        <canvas width="200" height="30">Область для рисунка.</canvas>
+      </details>
+      <details>
+        <summary>Аудио и видео</summary>
+        <p>Мяуканье кота:</p>
+        <audio controls preload="metadata">
+          <source src="https://upload.wikimedia.org/wikipedia/commons/5/53/Felis_silvestris_catus_meows.ogg" type="audio/ogg">
+          <a href="https://upload.wikimedia.org/wikipedia/commons/5/53/Felis_silvestris_catus_meows.ogg">Скачать аудио</a>
+        </audio>
+        <p>Коты смотрят в окно:</p>
+        <video controls width="300" height="169" preload="metadata">
+          <source src="https://upload.wikimedia.org/wikipedia/commons/8/84/Cat_body_language.webm" type="video/webm">
+          <track kind="captions" src="captions.vtt?v=cats" srclang="ru" label="Русские подписи" default>
+          <a href="https://upload.wikimedia.org/wikipedia/commons/8/84/Cat_body_language.webm">Скачать видео</a>
+        </video>
+      </details>
+      <details>
+        <summary>Диалоговое окно</summary>
+        <p>Диалог</p>
+        <dialog open>
+          <p>Привет! Я Иван, студент ВШЭ.</p>
+          <form method="dialog">
+          <button>Закрыть</button>
+          </form>
+         </dialog>
+      </details>
+      <noscript><p>Сайт нужен для демонстрации всех тегов html с лекций.</p></noscript>
+    </section>
+    <aside>
+      <h2>Обратная связь</h2>
+      <div><p>Вопрос или отзыв можно написать в <a href="feedback.html"></a>.</p></div>
+    </aside>
+  </main>
+  <footer>
+    <hr>
+    <p>Иван У. ВШЭ. Прикладная математика, 4 курс.<br>
+      Учебная работа. <time datetime="2026-12">Декабрь 2026 года</time>.</p>
+  </footer>
+</body>
+</html>
